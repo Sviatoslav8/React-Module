@@ -1,0 +1,88 @@
+.card{
+    width: 270px;
+    height: 200px;
+    
+    border-radius: 15px;
+    margin-bottom: 20px;
+    position: relative;
+    transition-duration: 0.4s;
+}
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+.mixCourses{
+    width: 200px;
+    position: absolute;
+}
+
+.mixCourses .newCourse{
+    left: 90px;
+}
+
+.cardFree .title{
+    margin-top: 55px;
+}
+
+.cardNew .title{
+    margin-top: 55px;
+}
+
+
+.newCourse{
+    position: absolute;
+    width: 60px;
+    height: 25px;
+    padding-top: 3px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    left: 20px;
+    top: 20px;
+    text-align: center;
+    background-color: rgb(226, 206, 22);
+}
+
+.intermediate{
+    border: 3px solid rgb(226, 206, 22);
+    background-color: rgb(255, 242, 182);
+}
+
+.advanced{
+    
+    border: 3px solid #e03bf6;
+    background-color: rgb(250, 201, 222);
+}
+
+.freeCourse{
+    position: absolute;
+    width: 60px;
+    height: 25px;
+    padding-top: 3px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    left: 20px;
+    top: 20px;
+    text-align: center;
+    background-color: rgb(24, 187, 119);
+}
+
+.beginner{
+    border: 3px solid #10b981;
+    background-color: rgb(222, 248, 222);
+}
+
+.item{
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.title{
+    margin-bottom: 10px;
+    width: 90%;
+}
+
+.level{
+    margin-bottom: 10px;
+}
